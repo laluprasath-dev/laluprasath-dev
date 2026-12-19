@@ -4,7 +4,9 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>I'm a Full Stack Developer passionate about building modern, scalable, and user-friendly web applications. I specialize in developing responsive frontend experiences, robust backend systems, RESTful APIs, and database-driven applications.
+
+With hands-on experience in modern JavaScript technologies, I enjoy turning ideas into practical digital products while focusing on clean code, performance, security, and maintainability.</em>
 
 
 ## 📊 GitHub Stats & Trophies
