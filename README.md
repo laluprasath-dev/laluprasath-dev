@@ -1,53 +1,28 @@
-# 👋 Hi, I'm Laluprasath  
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=laluprasath-dev"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=laluprasath-dev&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F162282770%3Fu%3Daee88f54d9d6c5e8f00207f54eae0f45d86a47d0%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=laluprasath-dev&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F162282770%3Fu%3Daee88f54d9d6c5e8f00207f54eae0f45d86a47d0%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of laluprasath-code's projects" />
+</picture></a>
 
-💻 **Backend Developer** specializing in **Node.js** & **TypeScript**  
-🚀 3+ years of experience building **scalable APIs, microservices & SaaS applications**  
-⚡ Passionate about **system design, clean code, and problem solving**  
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=laluprasath-dev&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=laluprasath-dev&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
----
+<a href="https://github.com/laluprasath-dev">GitHub</a> · <a href="https://developer-portfolio-virid-mu.vercel.app/">Website</a> · <a href="https://x.com/Laluprasatcoder">X</a>
 
-<p align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcGMweW9rZzh3eWxkZjVvdm5hZmc3czQ0YWtzNnVicHJ5c2gxOHBzdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MD0svLSDeudszrNrp0/giphy.gif" width="400" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=laluprasath-dev&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=laluprasath-dev&mode=dark&v=2026-11-11" width="100%" alt="About laluprasath-code: Backend Engineer (Node.js, TypeScript) with 3+ years of experience designing scalable APIs, microservices, and secure backend systems. Experienced in production" />
+</picture>
 
-## 🛠️ Tech Stack  
+### Up close
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,mongodb,postgres,nextjs,redis,docker,git,github,linux,vscode,gcp,gitlab,jest,npm,yarn,postman,prisma,supabase,vercel" />
-</p>
+<a href="https://github.com/laluprasath-dev/Dress-selling"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=laluprasath-dev&i=0&r=Dress-selling&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=laluprasath-dev&i=0&r=Dress-selling&mode=dark&v=2026-11-11" width="49%" alt="Dress-selling: " /></picture></a> <a href="https://github.com/laluprasath-dev/pocket-inspector"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=laluprasath-dev&i=1&r=pocket-inspector&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=laluprasath-dev&i=1&r=pocket-inspector&mode=dark&v=2026-11-11" width="49%" alt="pocket-inspector: " /></picture></a>
+<a href="https://github.com/laluprasath-dev/demon-tweek-scrapper"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=laluprasath-dev&i=2&r=demon-tweek-scrapper&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=laluprasath-dev&i=2&r=demon-tweek-scrapper&mode=dark&v=2026-11-11" width="49%" alt="demon-tweek-scrapper: " /></picture></a> <a href="https://github.com/laluprasath-dev/next-shine"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=laluprasath-dev&i=3&r=next-shine&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=laluprasath-dev&i=3&r=next-shine&mode=dark&v=2026-11-11" width="49%" alt="next-shine: " /></picture></a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=laluprasath-dev&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=laluprasath-dev&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-## 📊 GitHub Stats  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=laluprasath-dev&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=laluprasath-dev&layout=compact&theme=tokyonight" height="165"/>
-</p>
-
----
-
-## 🚀 Current Focus  
-
-- Building **microservices architecture** with Node.js & Docker  
-- Scaling **e-commerce & SaaS platforms**  
-- Exploring **cloud-native development (GCP, AWS)**  
-
----
-
-## 🌐 Connect with Me  
-
-<p align="left">
-<a href="https://www.linkedin.com/in/laluprasath-g-90729a332/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-  <a href="mailto:laluprasath.dev.in@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
----
-
- 
-
-
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=laluprasath-dev">GitSkins</a></sub>
